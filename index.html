@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy New Year 2026 🎉</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+body{
+    height:100vh;
+    background:linear-gradient(-45deg,#ff512f,#dd2476,#24c6dc,#514a9d);
+    background-size:400% 400%;
+    animation:bg 12s ease infinite;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+}
+@keyframes bg{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+.popup{
+    background:rgba(255,255,255,0.18);
+    backdrop-filter:blur(15px);
+    padding:40px;
+    border-radius:30px;
+    text-align:center;
+    width:90%;
+    max-width:430px;
+    box-shadow:0 0 50px rgba(255,255,255,0.6);
+    animation:pop 1s ease;
+}
+@keyframes pop{
+    from{transform:scale(0.5);opacity:0;}
+    to{transform:scale(1);opacity:1;}
+}
+h1{
+    font-size:2.3rem;
+    color:#fff;
+    text-shadow:0 0 20px #ff4d6d;
+}
+.year{
+    font-size:3.2rem;
+    color:#fff;
+    font-weight:600;
+    text-shadow:0 0 30px #fff;
+}
+.name{
+    font-size:1.5rem;
+    margin:10px 0;
+    color:#ffe3ec;
+    text-shadow:0 0 15px #ff7eb3;
+}
+p{
+    color:#fff;
+    font-size:1rem;
+    line-height:1.7;
+    margin-top:15px;
+}
+button{
+    margin-top:25px;
+    padding:12px 30px;
+    border:none;
+    border-radius:30px;
+    font-size:1rem;
+    background:#ff4d6d;
+    color:#fff;
+    cursor:pointer;
+    box-shadow:0 0 20px #ff4d6d;
+    transition:0.3s;
+}
+button:hover{
+    transform:scale(1.05);
+    background:#ff1e4d;
+}
+.heart{
+    position:absolute;
+    color:#ff4d6d;
+    font-size:20px;
+    animation:float 6s infinite linear;
+}
+@keyframes float{
+    from{transform:translateY(100vh);opacity:1;}
+    to{transform:translateY(-10vh);opacity:0;}
+}
+.firework{
+    position:absolute;
+    width:4px;
+    height:4px;
+    background:white;
+    border-radius:50%;
+    animation:boom 2s infinite ease-out;
+}
+@keyframes boom{
+    0%{transform:scale(0);opacity:1;}
+    100%{transform:scale(6);opacity:0;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="popup">
+    <h1>🎉 Happy New Year 🎉</h1>
+    <div class="year">2026</div>
+    <div class="name">✨ Monika ✨</div>
+
+    <p>
+        Dear Monika 💖<br><br>
+        2026 sirf ek saal nahi,  
+        balki tere liye ek nayi shuruaat ho ✨<br><br>
+        Har sapna jo tu dekhe,  
+        woh poora ho,  
+        har muskaan jo tu chahe,  
+        woh kabhi kam na ho 💫<br><br>
+        Tu meri life ka sabse special part hai,  
+        aur hamesha rahegi 💕<br><br>
+        Cheers to more memories,  
+        laughs aur endless happiness 😄
+    </p>
+
+    <button onclick="alert('Best Friends Forever 💕🥂')">
+        Tap for Surprise 🎁
+    </button>
+</div>
+
+<script>
+// Hearts
+for(let i=0;i<25;i++){
+    let h=document.createElement("div");
+    h.className="heart";
+    h.innerHTML="💖";
+    h.style.left=Math.random()*100+"vw";
+    h.style.animationDuration=(3+Math.random()*5)+"s";
+    document.body.appendChild(h);
+}
+
+// Fireworks
+setInterval(()=>{
+    let f=document.createElement("div");
+    f.className="firework";
+    f.style.left=Math.random()*100+"vw";
+    f.style.top=Math.random()*100+"vh";
+    document.body.appendChild(f);
+    setTimeout(()=>f.remove(),2000);
+},400);
+</script>
+
+</body>
+</html>
